@@ -19,6 +19,32 @@ AlphaSwarm Sovereign replaces fragile black-box trading bots with an **explainab
 
 ---
 
+## 📸 Dashboard & Visual Intelligence
+
+### 1. Institutional Terminal Dashboard
+![Dashboard Overview](assets/screenshots/dashboard-overview.svg)
+*Real-time glassmorphic terminal featuring live KPI strips, interactive technical charts, Multimodal Vision pattern badges, consensus verdict hero card, and active Alpaca holdings.*
+
+---
+
+### 2. Multi-Agent Adversarial Debate Arena (Web Speech Audio Synthesis)
+![Dialectic Debate Arena](assets/screenshots/dialectic-debate.svg)
+*Turn-by-turn dialectic streaming over Server-Sent Events (SSE) with synchronized browser Web Speech synthesis, distinct institutional agent voices, and typewriter animation.*
+
+---
+
+### 3. Institutional LP Investment Memorandum (PDF Generator)
+![LP Investment Memorandum Preview](assets/screenshots/lp-memo-preview.svg)
+*1-Click LP Memorandum generator compiling Fund Headers, Executive Summaries, Multimodal Vision geometry, 1,000-path Monte Carlo 95% VaR, and dialectic transcripts into audit-ready PDF documents.*
+
+---
+
+### 4. Docker Container Topology & Fiduciary Gateway
+![Docker Container Architecture](assets/screenshots/docker-health.svg)
+*Production multi-container orchestration with FastAPI on port 8000, Next.js on port 3000, and Alpaca Paper Trading Gateway with BYOK AES-256 cryptographic vault.*
+
+---
+
 ## 📐 System Architecture
 
 ```
@@ -163,6 +189,12 @@ alpha-swarm/
 ├── .env.example                    # Master environment configuration template
 ├── LICENSE                         # MIT License
 ├── README.md                       # Institutional documentation
+├── assets/
+│   └── screenshots/                # Visual intelligence & dashboard screenshots
+│       ├── dashboard-overview.svg  # Full terminal UI overview
+│       ├── dialectic-debate.svg    # Adversarial debate & voice synthesis
+│       ├── lp-memo-preview.svg     # ReportLab LP memorandum document preview
+│       └── docker-health.svg       # Docker container topology & service health
 ├── backend/
 │   ├── Dockerfile                  # Python 3.11 backend container
 │   ├── requirements.txt            # FastAPI, Alpaca-py, ReportLab, Cryptography
@@ -184,7 +216,7 @@ alpha-swarm/
     ├── Dockerfile                  # Next.js 14 standalone production image
     ├── package.json                # Dependencies (Tailwind, Lucide, Framer Motion, Axios)
     ├── next.config.js              # Next.js App Router configuration
-    ├── tailwind.config.ts          # Obsidian & neon emerald/cyan palette
+    ├── tailwind.config.js          # Obsidian & neon emerald/cyan palette
     └── src/
         ├── app/
         │   ├── layout.tsx          # Root layout with dark luxury theme

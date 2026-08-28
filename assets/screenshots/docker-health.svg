@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dockerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08090C"/>
+      <stop offset="100%" stop-color="#0E1726"/>
+    </linearGradient>
+    <linearGradient id="dockerBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2496ED"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="480" fill="url(#dockerBg)"/>
+
+  <!-- Main Container Wrapper -->
+  <rect x="30" y="25" width="900" height="430" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+  
+  <circle cx="60" cy="55" r="12" fill="#2496ED" opacity="0.2"/>
+  <text x="82" y="60" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto" font-size="16" font-weight="900">Docker Container Orchestration &amp; Service Health</text>
+  <text x="82" y="78" fill="#8B949E" font-family="monospace" font-size="11">Production Container Topology (docker-compose up -d)</text>
+
+  <!-- Container 1: Backend -->
+  <g transform="translate(60, 105)">
+    <rect width="385" height="210" rx="14" fill="#0D1117" stroke="#2496ED" stroke-width="1.5"/>
+    <rect x="20" y="20" width="100" height="24" rx="6" fill="#2496ED" fill-opacity="0.2"/>
+    <text x="70" y="36" fill="#2496ED" font-family="monospace" font-size="10.5" font-weight="800" text-anchor="middle">CONTAINER</text>
+    
+    <text x="20" y="72" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="16" font-weight="800">alphaswarm-backend</text>
+    <text x="20" y="92" fill="#00F59B" font-family="monospace" font-size="11" font-weight="700">● Up (healthy) • Port 8000:8000</text>
+
+    <text x="20" y="125" fill="#8B949E" font-family="monospace" font-size="10">• FastAPI SaaS REST &amp; SSE Stream Gateway</text>
+    <text x="20" y="145" fill="#8B949E" font-family="monospace" font-size="10">• BYOK AES-256 Cryptographic Vault</text>
+    <text x="20" y="165" fill="#8B949E" font-family="monospace" font-size="10">• 1,000-Path Monte Carlo 95% VaR Sentinel</text>
+    <text x="20" y="185" fill="#8B949E" font-family="monospace" font-size="10">• ReportLab LP Memorandum PDF Generator</text>
+  </g>
+
+  <!-- Container 2: Frontend -->
+  <g transform="translate(515, 105)">
+    <rect width="385" height="210" rx="14" fill="#0D1117" stroke="#00F59B" stroke-width="1.5"/>
+    <rect x="20" y="20" width="100" height="24" rx="6" fill="#00F59B" fill-opacity="0.2"/>
+    <text x="70" y="36" fill="#00F59B" font-family="monospace" font-size="10.5" font-weight="800" text-anchor="middle">CONTAINER</text>
+    
+    <text x="20" y="72" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="16" font-weight="800">alphaswarm-frontend</text>
+    <text x="20" y="92" fill="#00F59B" font-family="monospace" font-size="11" font-weight="700">● Up • Port 3000:3000</text>
+
+    <text x="20" y="125" fill="#8B949E" font-family="monospace" font-size="10">• Next.js 14 Production Server (App Router)</text>
+    <text x="20" y="145" fill="#8B949E" font-family="monospace" font-size="10">• Browser Web Speech Voice Synthesis (TTS)</text>
+    <text x="20" y="165" fill="#8B949E" font-family="monospace" font-size="10">• Glassmorphic Terminal Dashboard UI</text>
+    <text x="20" y="185" fill="#8B949E" font-family="monospace" font-size="10">• Natural Language AI Copilot Drawer</text>
+  </g>
+
+  <!-- External Alpaca Gateway Strip -->
+  <g transform="translate(60, 335)">
+    <rect width="840" height="95" rx="12" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
+    <text x="24" y="32" fill="#FFD100" font-family="-apple-system, sans-serif" font-size="13" font-weight="800">🦙 Alpaca Paper &amp; Live Broker API Gateway</text>
+    <text x="24" y="52" fill="#8B949E" font-family="monospace" font-size="10.5">Account PA3YUKHVMBVC • Sub-second Bracket Order Execution (Market Buy + SL/TP Legs) • $100,000 Portfolio Equity</text>
+    <text x="24" y="74" fill="#00F59B" font-family="monospace" font-size="10.5">✓ JIT Credentials Decryption &amp; Fiduciary Circuit Breaker Intraday Guard Active</text>
+  </g>
+</svg>

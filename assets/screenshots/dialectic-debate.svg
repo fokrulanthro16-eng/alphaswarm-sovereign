@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08090C"/>
+      <stop offset="100%" stop-color="#0F141C"/>
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="580" fill="url(#bg2)"/>
+
+  <!-- Panel Header -->
+  <rect x="30" y="25" width="940" height="525" rx="18" fill="url(#cardGrad2)" stroke="#30363D" stroke-width="1.2"/>
+  
+  <text x="60" y="65" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto" font-size="18" font-weight="900">Multi-Agent Adversarial Debate Arena</text>
+  <text x="60" y="86" fill="#8B949E" font-family="monospace" font-size="12">Turn-by-Turn Dialectic Streaming &amp; Real-Time Web Speech Audio Synthesis</text>
+
+  <!-- Status / Voice Controls -->
+  <rect x="740" y="48" width="105" height="28" rx="8" fill="#7000FF" fill-opacity="0.2" stroke="#7000FF" stroke-opacity="0.4"/>
+  <text x="792" y="66" fill="#D2A8FF" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">🔊 Voice: ON</text>
+  <rect x="855" y="48" width="90" height="28" rx="8" fill="#00F0FF" fill-opacity="0.1" stroke="#00F0FF" stroke-opacity="0.3"/>
+  <text x="900" y="66" fill="#00F0FF" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">● SSE Live</text>
+
+  <!-- Vision Banner -->
+  <rect x="60" y="105" width="880" height="42" rx="10" fill="#00F0FF" fill-opacity="0.08" stroke="#00F0FF" stroke-opacity="0.2"/>
+  <text x="80" y="131" fill="#00F0FF" font-family="monospace" font-size="11" font-weight="700">👁️ Multimodal Vision Agent:</text>
+  <text x="260" y="131" fill="#C9D1D9" font-family="-apple-system, sans-serif" font-size="11">Ascending Channel Formation verified with 86% confidence. Key support zone anchored at $122.50.</text>
+
+  <!-- Turn 1: Bull -->
+  <g transform="translate(60, 162)">
+    <rect width="880" height="74" rx="12" fill="#161B22" stroke="#00F59B" stroke-opacity="0.3" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#00F59B" font-family="-apple-system, sans-serif" font-size="12" font-weight="800">🐂 Bull Researcher (Aggressive Alpha)</text>
+    <text x="830" y="28" fill="#8B949E" font-family="monospace" font-size="10">Step 1</text>
+    <text x="20" y="52" fill="#E6EDF3" font-family="-apple-system, sans-serif" font-size="11">"Examining NVDA at $128.40. Macro News Sentiment is strongly supportive at +0.35. MACD histogram expands at +0.45 with healthy RSI (54.2). Strong case for momentum long."</text>
+  </g>
+
+  <!-- Turn 2: Bear -->
+  <g transform="translate(60, 248)">
+    <rect width="880" height="74" rx="12" fill="#161B22" stroke="#FF7B72" stroke-opacity="0.3" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#FF7B72" font-family="-apple-system, sans-serif" font-size="12" font-weight="800">🐻 Bear Skeptic (Risk Auditor)</text>
+    <text x="830" y="28" fill="#8B949E" font-family="monospace" font-size="10">Step 2</text>
+    <text x="20" y="52" fill="#E6EDF3" font-family="-apple-system, sans-serif" font-size="11">"Daily ATR is running at 2.49%. Furthermore, trade memory recalls overhead resistance near $134.80. We must enforce dynamic stop-loss brackets before committing capital."</text>
+  </g>
+
+  <!-- Turn 3: Bull Rebuttal -->
+  <g transform="translate(60, 334)">
+    <rect width="880" height="74" rx="12" fill="#161B22" stroke="#00F59B" stroke-opacity="0.3" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#00F59B" font-family="-apple-system, sans-serif" font-size="12" font-weight="800">🐂 Bull Researcher (Rebuttal)</text>
+    <text x="830" y="28" fill="#8B949E" font-family="monospace" font-size="10">Step 3</text>
+    <text x="20" y="52" fill="#E6EDF3" font-family="-apple-system, sans-serif" font-size="11">"Support at SMA 20 ($124.50) is structurally sound. Enforcing a 1.5x ATR dynamic Stop-Loss keeps max portfolio risk strictly below our 2.0% ceiling."</text>
+  </g>
+
+  <!-- Turn 4: Portfolio Manager Arbiter -->
+  <g transform="translate(60, 420)">
+    <rect width="880" height="105" rx="14" fill="#1F1B2E" stroke="#D2A8FF" stroke-opacity="0.4" stroke-width="1.5"/>
+    <text x="20" y="28" fill="#D2A8FF" font-family="-apple-system, sans-serif" font-size="13" font-weight="900">🏛️ Portfolio Manager (Fiduciary Arbiter)</text>
+    <text x="830" y="28" fill="#D2A8FF" font-family="monospace" font-size="10">Consensus</text>
+    <text x="20" y="52" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">"Dialectic evaluated. Action: BUY with 85% conviction. Passing execution parameters to Risk Sentinel for 1,000-path Monte Carlo 95% VaR validation."</text>
+    <rect x="20" y="68" width="840" height="24" rx="6" fill="#00F59B" fill-opacity="0.12"/>
+    <text x="30" y="84" fill="#00F59B" font-family="monospace" font-size="10.5" font-weight="700">✓ Risk Sentinel Authorized: 15 Shares NVDA • Stop-Loss: $123.60 • Take-Profit: $138.00 (1:2.00 R:R)</text>
+  </g>
+</svg>
